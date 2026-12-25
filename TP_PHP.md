@@ -1,0 +1,22 @@
+# <span style="color: cyan">DIALLO Mouhamadou Moustapha - TP PHP</span> 
+
+### Creation du répertoire de travail
+- Creation dans le terminal PHP Storm
+![creation_folder_tp.png](captures/creation_folder_tp.png)
+
+- Arborescence
+![img.png](captures/arborescence.png)
+
+## Chapitre 1
+
+### Exercice 1: Questions de compréhension
+1. PHP est l'acronyme de *PHP Hypertext Preprocessor*.
+2. Pour un site **statique**, la structure HTML/CSS est celle définie depuis sa création,et est **immuable**. Tandis que pour un site **dynamique**, cette structure HTML/CSS peut être modifiée à tout moment (par l'utilisateur, un script automatisé côté serveur, ou suite à une interaction avec la BD …). 
+3. Le code PHP s'exécute côté serveur
+4. Le serveur Apache est .
+5. Tous sont des fonctions d'affichage. Cependant, print ne prend qu'un seul argument et retourne toujours 1, tandis qu'echo peut prendre plusieurs arguments, séparés par une virgule, et ne reoutrne rien.
+6. XAMPP ou WAMPP (ou encore Laragon) nous permettent de simuler un serveur sur notre propre machine, sachant, comme nous l'avons précisé tantot, que PHP s'exécute côté serveur. Il est ainsi possible de tester son code sans pour autant payer des frais de déploiement.
+7. Tout à fait, PHP est bien sensible à la casse pour les variables.
+8. Non, le navigateur (qui est un client et non un serveur), ne reçoit pas directement le code PHP.
+   Le code source est d'abord interprété par le serveur web Apache, avant que le résultat ne soit envoyé au navigateur (Chrome, Safari, Opera, …) sous format HTML, CSS, JSON ou autres.
+
