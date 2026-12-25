@@ -25,6 +25,14 @@
 - la variable devant stocker l'âge (2age), commence par un chiffre, ce qui est interdit dans la plupart des langages, dont PHP;
 - oubli des guillemets pour lors de l'attribution de la valeur "Dakar" à la variable ville : "Dakar" sera donc considéré comme une variable, et nom un string, ce qui déclenchera une erreur du type "unknown variable Dakar" ;
 - Les variables étant sensibles à la casse (nom et Nom), PHP affichera une erreur pour la ligne echo $Nom. Au passage, il y aura aussi une erreur pour echo $2age, comme nous l'avons indiqué précédemment. De même aussi, echo $ville ne s'exécutera pas, à cause de l'erreur déjà citée.
-- Il y a un point-virgule oublié à la ligne  
+- Il y a un point-virgule oublié à la ligne "echo $prenom"
+ 
 
+### Exercice 5: Analyse d’un programme
 
+Résultat du programme : <br>
+````terminaloutput
+-> 15
+-> 5
+-> Resultat : 20
+````
