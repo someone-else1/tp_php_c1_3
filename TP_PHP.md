@@ -40,3 +40,15 @@
 1. Affectation, respectivement, des valeurs 10 et 5, aux variables x et y ;
 2. Puis x reçoit 15 (10 + 5), et y reçoit 10 (15 - 5) ;
 3. Ensuite le résultat de leur addition, 25 (15 + 10) est affiché.
+
+## Chapitre 2
+
+### Exercice 6 : Types de données
+- a est un int
+- b est un string
+- c est un float
+- d est un booleen
+- e est un null
+- f est un tableau
+- g est un booleen
+- h est un string
