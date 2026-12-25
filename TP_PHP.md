@@ -20,3 +20,11 @@
 8. Non, le navigateur (qui est un client et non un serveur), ne reçoit pas directement le code PHP.
    Le code source est d'abord interprété par le serveur web Apache, avant que le résultat ne soit envoyé au navigateur (Chrome, Safari, Opera, …) sous format HTML, CSS, JSON ou autres.
 
+### Exercice 3 : Détection et correction des erreurs
+
+- la variable devant stocker l'âge (2age), commence par un chiffre, ce qui est interdit dans la plupart des langages, dont PHP;
+- oubli des guillemets pour lors de l'attribution de la valeur "Dakar" à la variable ville : "Dakar" sera donc considéré comme une variable, et nom un string, ce qui déclenchera une erreur du type "unknown variable Dakar" ;
+- Les variables étant sensibles à la casse (nom et Nom), PHP affichera une erreur pour la ligne echo $Nom. Au passage, il y aura aussi une erreur pour echo $2age, comme nous l'avons indiqué précédemment. De même aussi, echo $ville ne s'exécutera pas, à cause de l'erreur déjà citée.
+- Il y a un point-virgule oublié à la ligne  
+
+
