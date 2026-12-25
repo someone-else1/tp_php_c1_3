@@ -30,9 +30,13 @@
 
 ### Exercice 5: Analyse d’un programme
 
-Résultat du programme : <br>
+- Résultat du programme : <br>
 ````terminaloutput
 -> 15
--> 5
--> Resultat : 20
+-> 10
+-> Resultat : 25
 ````
+- Explication détaillée:
+1. Affectation, respectivement, des valeurs 10 et 5, aux variables x et y ;
+2. Puis x reçoit 15 (10 + 5), et y reçoit 10 (15 - 5) ;
+3. Ensuite le résultat de leur addition, 25 (15 + 10) est affiché.
