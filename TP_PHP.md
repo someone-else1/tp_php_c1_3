@@ -52,3 +52,5 @@
 - f est un tableau
 - g est un booleen
 - h est un string
+  - Différence entre $a == $b
+     et $a === $b : <br> "==" est une comparaison souple, c'est-à-dire qu'elle ne compare uniquement que les valeurs, en effectuant parfois d'abord une conversion de type (ex : 25 == "25" renverrait true). "===" quant à lui est un comparateur strict. Il compare la **valeur** et le **type** (ex : 25 === "25" renverrait cette fois-ci false).
