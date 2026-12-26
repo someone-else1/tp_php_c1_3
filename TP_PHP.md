@@ -70,3 +70,11 @@ Résultat des deux programmes, sans leur exécution : <br>
 -> 571020
 ````
 
+## Chapitre 3
+### Exercice 20 — Débogage des fonctions et tableaux
+
+Les erreurs:
+- erreur au niveau de la condition, dans la boucle ( i strictement inférieur à count($notes) au lieu de i inférieur ou égal à count($notes) ).
+- erreur de logique dans le calcul de la somme. Mettre += $note[$i] au lieu de = note[$i] seulement. <br>
+  Sachant que dans cet exemple précis, on ne veut pas juste afficher la moyenne, mais plutôt l'utiliser pour vérifier une condition, il serait plus judicieux d'utiliser un return (on retourne donc la moyenne).
+
