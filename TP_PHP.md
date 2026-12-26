@@ -28,7 +28,7 @@
 - Il y a un point-virgule oublié à la ligne "echo $prenom"
  
 
-### Exercice 5: Analyse d’un programme
+### Exercice 5 : Analyse d’un programme
 
 - Résultat du programme : <br>
 ````terminaloutput
@@ -54,3 +54,19 @@
 - h est un string
   - Différence entre $a == $b
      et $a === $b : <br> "==" est une comparaison souple, c'est-à-dire qu'elle ne compare uniquement que les valeurs, en effectuant parfois d'abord une conversion de type (ex : 25 == "25" renverrait true). "===" quant à lui est un comparateur strict. Il compare la **valeur** et le **type** (ex : 25 === "25" renverrait cette fois-ci false).
+
+### Exercice 8: Opérateurs et expressions
+Résultat des deux programmes, sans leur exécution : <br>
+- le premier programme retournera :
+````terminaloutput
+-> 22
+-> 12
+-> 85
+-> 3.4
+-> 2
+````
+- le deuxième programme retournera :
+````terminaloutput
+-> 571020
+````
+
