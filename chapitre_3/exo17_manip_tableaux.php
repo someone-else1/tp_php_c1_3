@@ -10,7 +10,7 @@ $groupe3 = array_merge($groupe1, $groupe2);
 sort($groupe3);
 
 // Vérification de la présence de "Fatou" dans le tableau :
-echo "Occurrences de 'Fatou' dans le tableau fusionné: " . in_array("Fatou", $groupe3);
+echo "Présence de 'Fatou' : " . (in_array("Fatou", $groupe3) ? "Oui" : "Non");
 echo "<br>";
 
 // Nombre d'étudiants
